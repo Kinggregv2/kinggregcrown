@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "net.customhelmet.mixin",
+	"compatibilityLevel": "JAVA_${java}",
+	"client": [
+		"AvatarRenderStateMixin",
+		"AvatarRendererMixin",
+		"HumanoidArmorLayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "customhelmet",
+	"version": "${version}",
+	"name": "Custom Netherite Helmet",
+	"description": "Gives one specific player's netherite helmet a custom texture.",
+	"authors": [
+		"Kinggregv2"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/customhelmet/icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "customhelmet.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}"
+	},
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/kinggregcrown"
+	}
+}
